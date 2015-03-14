@@ -84,7 +84,7 @@ Json Parameters:
 * "LastActivityDateUtc"(long milliseconds): From counting the number of milliseconds 01/01/1970 0:0:0
 * "ErrorMessage"(string): 'ResultCode=2, Authantication Failed'
 * "ResultCode" : `1: success, 2: fail`
-* "LoginToken" : `Response heard token = LoginToken`
+* "LoginToken" : `Request header token = LoginToken`
 
 ### 1.2 Customer Change Password
 `POST /api/customer/changepassword`
